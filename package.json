@@ -1,0 +1,23 @@
+{
+  "name": "cypress-casos-de-prueba",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ruben Rodriguez",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rubencrow32/casos_de_prueba.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rubencrow32/casos_de_prueba/issues"
+  },
+  "homepage": "https://github.com/rubencrow32/casos_de_prueba#readme"
+}
